@@ -186,8 +186,8 @@ ol {
 }
 
 .logo-image {
-  width: 44px;
-  height: 44px;
+  width: 88px;
+  height: 88px;
   object-fit: contain;
   display: block;
 }
@@ -444,6 +444,10 @@ blockquote cite {
   align-items: center;
 }
 
+.cta-band .lead {
+  color: #fff;
+}
+
 .site-footer {
   background: var(--color-ink);
   color: #fff;
@@ -461,6 +465,10 @@ blockquote cite {
   font-size: 0.95rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
+}
+
+.site-footer .logo-tagline {
+  color: #fff;
 }
 
 .footer-grid ul {
@@ -482,8 +490,8 @@ blockquote cite {
 }
 
 .maple-leaf {
-  width: 26px;
-  height: 26px;
+  width: 52px;
+  height: 52px;
   fill: var(--color-accent);
 }
 
@@ -693,4 +701,8 @@ summary {
     transition: none !important;
     animation: none !important;
   }
+}
+.hero .eyebrow,
+.hero .lead {
+  color: #fff;
 }
