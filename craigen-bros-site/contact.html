@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Craigen Bros | Request a Quote</title>
+    <meta
+      name="description"
+      content="Contact Craigen Bros for custom home construction, excavator rental, or wedding tent rental in Newburgh, Ontario and surrounding areas."
+    />
+    <link rel="canonical" href="https://craigenbros.ca/contact.html" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&amp;family=Source+Serif+4:wght@400;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Craigen Bros",
+        "url": "https://craigenbros.ca/",
+        "image": "https://craigenbros.ca/assets/img/construction/construction-hero.svg",
+        "telephone": "+1-613-555-0123",
+        "email": "info@craigenbros.ca",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "123 County Road 22",
+          "addressLocality": "Newburgh",
+          "addressRegion": "ON",
+          "postalCode": "K0K 2S0",
+          "addressCountry": "CA"
+        },
+        "areaServed": [
+          "Newburgh, ON",
+          "Napanee, ON",
+          "Kingston, ON",
+          "Lennox and Addington County, ON"
+        ],
+        "description": "Custom home construction, excavator rental, and wedding/event tent rental across rural Lennox & Addington County.",
+        "priceRange": "$$",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "07:00",
+            "closes": "17:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">
+          <span class="logo-mark" aria-hidden="true">CB</span>
+          <span class="logo-text">
+            <span class="logo-name">Craigen Bros</span>
+            <span class="logo-tagline">Custom Homes &amp; Rentals</span>
+          </span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+          <ul>
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="new-home-construction.html">New Home Construction</a></li>
+            <li><a class="nav-link" href="excavator-rental.html">Excavator Rental</a></li>
+            <li><a class="nav-link" href="wedding-tent-rental.html">Tent Rental</a></li>
+            <li><a class="nav-link" href="projects.html">Projects</a></li>
+            <li><a class="nav-link" href="about.html">About</a></li>
+            <li><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="button button-primary header-cta" href="contact.html">Request a Quote</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h1>Request a quote or consultation</h1>
+            <p class="lead">
+              Tell us about your project, rental, or event. We will respond within one business day with next steps.
+            </p>
+          </div>
+          <div>
+            <img src="assets/img/construction/construction-build-2.svg" alt="Craft detail from a custom build" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div class="form-panel">
+            <form data-inquiry-form action="mailto:info@craigenbros.ca" method="post" enctype="text/plain">
+              <fieldset>
+                <legend>Contact details</legend>
+                <div class="field-grid">
+                  <div>
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" required />
+                  </div>
+                  <div>
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required />
+                  </div>
+                  <div>
+                    <label for="phone">Phone</label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+                  </div>
+                  <div>
+                    <label for="location">Project location</label>
+                    <input id="location" name="location" type="text" autocomplete="address-level2" required />
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Service details</legend>
+                <div>
+                  <label for="service">Service needed</label>
+                  <select id="service" name="service" data-service-select required>
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="new-home">New Home Construction</option>
+                    <option value="excavator">Excavator Rental</option>
+                    <option value="tent">Tent Rental</option>
+                  </select>
+                </div>
+
+                <div data-service="new-home" hidden>
+                  <div class="field-grid">
+                    <div>
+                      <label for="budget">Estimated budget</label>
+                      <input id="budget" name="budget" type="text" data-required />
+                    </div>
+                    <div>
+                      <label for="timeline">Desired start date</label>
+                      <input id="timeline" name="timeline" type="text" data-required />
+                    </div>
+                    <div>
+                      <label for="lot">Do you already own the lot?</label>
+                      <select id="lot" name="lot" data-required>
+                        <option value="">Select</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                      </select>
+                    </div>
+                    <div>
+                      <label for="size">Approximate square footage</label>
+                      <input id="size" name="size" type="text" data-required />
+                    </div>
+                  </div>
+                </div>
+
+                <div data-service="excavator" hidden>
+                  <div class="field-grid">
+                    <div>
+                      <label for="rental-duration">Rental duration</label>
+                      <input id="rental-duration" name="rental_duration" type="text" data-required />
+                    </div>
+                    <div>
+                      <label for="equipment-size">Preferred equipment size</label>
+                      <input id="equipment-size" name="equipment_size" type="text" data-required />
+                    </div>
+                    <div>
+                      <label for="delivery">Delivery address</label>
+                      <input id="delivery" name="delivery_address" type="text" data-required />
+                    </div>
+                    <div>
+                      <label for="operator">Operator required?</label>
+                      <select id="operator" name="operator" data-required>
+                        <option value="">Select</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div data-service="tent" hidden>
+                  <div class="field-grid">
+                    <div>
+                      <label for="event-date">Event date</label>
+                      <input id="event-date" name="event_date" type="text" data-required />
+                    </div>
+                    <div>
+                      <label for="guest-count">Estimated guest count</label>
+                      <input id="guest-count" name="guest_count" type="number" min="0" data-required />
+                    </div>
+                    <div>
+                      <label for="venue">Venue address</label>
+                      <input id="venue" name="venue" type="text" data-required />
+                    </div>
+                    <div>
+                      <label for="layout">Seating style</label>
+                      <input id="layout" name="seating_style" type="text" data-required />
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="message">Project details</label>
+                  <textarea id="message" name="message" placeholder="Tell us about your project, timeline, or event details." required></textarea>
+                </div>
+              </fieldset>
+
+              <div class="form-status" role="status" aria-live="polite">
+                We reply within one business day. For urgent requests, call us directly.
+              </div>
+
+              <button class="button button-primary" type="submit">Send request</button>
+              <p class="lead">Prefer email? <a href="mailto:info@craigenbros.ca">info@craigenbros.ca</a></p>
+            </form>
+          </div>
+          <div>
+            <div class="section-header">
+              <p class="eyebrow">Contact info</p>
+              <h2>Reach the Craigen Bros team</h2>
+              <p class="lead">Serving Newburgh, Napanee, Kingston, and rural Lennox &amp; Addington County.</p>
+            </div>
+            <div class="card">
+              <h3>Office</h3>
+              <p>Newburgh, Ontario</p>
+              <p>(613) 555-0123</p>
+              <p>info@craigenbros.ca</p>
+            </div>
+            <div class="card">
+              <h3>Hours</h3>
+              <p>Monday&ndash;Friday: 7:00am&ndash;5:00pm</p>
+              <p>Saturday: By appointment</p>
+              <p>Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="logo">
+            <span class="logo-mark" aria-hidden="true">CB</span>
+            <span class="logo-text">
+              <span class="logo-name">Craigen Bros</span>
+              <span class="logo-tagline">Custom Homes &amp; Rentals</span>
+            </span>
+          </div>
+          <p>Building custom homes and providing rentals across rural Lennox &amp; Addington County.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="service-area.html">Service Area</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="new-home-construction.html">New Home Construction</a></li>
+            <li><a href="excavator-rental.html">Excavator Rental</a></li>
+            <li><a href="wedding-tent-rental.html">Tent Rental</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Service Area</h4>
+          <ul>
+            <li>Newburgh</li>
+            <li>Napanee</li>
+            <li>Kingston</li>
+            <li>Lennox &amp; Addington County</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>(613) 555-0123</li>
+            <li>info@craigenbros.ca</li>
+            <li>Newburgh, Ontario</li>
+            <li>Mon&ndash;Fri 7:00am&ndash;5:00pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <svg class="maple-leaf" viewBox="0 0 64 64" aria-hidden="true">
+          <path
+            d="M32 6l6 12 12-2-6 12 14 5-10 7 5 14-12-5-9 12-9-12-12 5 5-14-10-7 14-5-6-12 12 2z"
+          />
+        </svg>
+        <p>Copyright &copy; 2024 Craigen Bros. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
